@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل طلبة تمريض</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0fa24a; /* خلفية خضراء غامقة */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+        }
+
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            width: 400px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #0fa24a;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0c8a3d;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .school-name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .address {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .chairman {
+            margin-top: 5px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- اسم المدرسة في الأعلى -->
+<div class="school-name">
+    مدرسة المنار الثانوية الفنية للتمريض
+</div>
+
+<div class="container">
+    <h2>تسجيل بيانات الطلبة</h2>
+
+    <!-- نموذج التسجيل -->
+    <form action="رابط_الفورم_الذي_نسخته" method="POST">
+        <!-- الاسم الكامل -->
+        <input type="text" name="full_name" placeholder="الاسم بالكامل" required>
+        
+        <!-- النوع -->
+        <select name="gender" required>
+            <option value="">اختر النوع</option>
+            <option value="Male">ذكر</option>
+            <option value="Female">أنثى</option>
+        </select>
+
+        <!-- الشهادة -->
+        <select name="certificate" required>
+            <option value="">اختر الشهادة</option>
+            <option value="HighSchool">اعدادية عامة</option>
+            <option value="TechnicalDiploma">اعدادية ازهرية</option>
+        </select>
+
+        <!-- رقم الموبايل -->
+        <input type="tel" name="phone" placeholder="رقم الموبايل" required>
+
+        <!-- البريد الإلكتروني -->
+        <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+
+        <!-- العنوان بالتفصيل -->
+        <textarea name="address" placeholder="عنوان السكن بالتفصيل" required></textarea>
+
+        <!-- اسم ولي الأمر -->
+        <input type="text" name="guardian_name" placeholder="اسم ولي الأمر" required>
+
+        <!-- وظيفة ولي الأمر -->
+        <input type="text" name="guardian_job" placeholder="وظيفة ولي الأمر" required>
+
+        <!-- سنة التخرج -->
+        <input type="text" name="graduation_year" placeholder="سنة التخرج" required>
+
+        <!-- المجموع -->
+        <input type="text" name="total_grade" placeholder="المجموع" required>
+
+        <!-- زر الإرسال -->
+        <button type="submit">إرسال البيانات</button>
+    </form>
+</div>
+
+<!-- العنوان ورئيس مجلس الإدارة في الأسفل -->
+<div class="footer">
+    <div class="address">
+        العنوان: الصيرفي - ايتاي البارود - البحيرة
+    </div>
+    <div class="chairman">
+        رئيس مجلس الإدارة: د/ أحمد سعيد الصاوي
+    </div>
+</div>
+
+</body>
+</html>
