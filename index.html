@@ -20,7 +20,8 @@
             background: white;
             padding: 25px;
             border-radius: 12px;
-            width: 400px;
+            width: 90%; /* عرض الصفحة يتناسب مع الموبايل */
+            max-width: 500px; /* أقصى عرض 500px ليتناسب مع الشاشات الكبيرة */
             box-shadow: 0 0 15px rgba(0,0,0,0.2);
             text-align: center;
         }
@@ -60,72 +61,77 @@
             color: #333;
         }
 
-        .school-name {
-            font-size: 20px;
-            font-weight: bold;
-            margin-bottom: 15px;
+        /* عرض الصورة في الهيدر */
+        .header-image {
+            width: 100%;
+            max-width: 500px; /* الحد الأقصى لعرض الصورة */
+            margin-bottom: 20px;
         }
 
-        .address {
-            margin-top: 20px;
-            font-size: 14px;
-        }
+        /* Media query لجعل الصفحة متوافقة مع الهواتف */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
 
-        .chairman {
-            margin-top: 5px;
-            font-size: 14px;
+            .container {
+                width: 100%;
+                padding: 15px;
+            }
+
+            .header-image {
+                width: 90%; /* حجم الصورة على الموبايل */
+            }
         }
     </style>
 </head>
 <body>
 
-<!-- اسم المدرسة في الأعلى -->
-<div class="school-name">
-    مدرسة المنار الثانوية الفنية للتمريض
-</div>
+<!-- إضافة الصورة في الهيدر -->
+<img src="index/unnamed.png" alt="اسم المدرسة" class="header-image">
 
 <div class="container">
     <h2>تسجيل بيانات الطلبة</h2>
 
     <!-- نموذج التسجيل -->
-    <form action="رابط_الفورم_الذي_نسخته" method="POST">
+    <form action="https://docs.google.com/forms/d/e/1FAIpQLScLUS3uuynaUQjoXhJHV6dfRqct_R-0_VkIMxsLsZUUK4IHfA/formResponse" method="POST">
         <!-- الاسم الكامل -->
-        <input type="text" name="full_name" placeholder="الاسم بالكامل" required>
+        <input type="text" name="entry.2005620554" placeholder="الاسم بالكامل" required>
         
         <!-- النوع -->
-        <select name="gender" required>
+        <select name="entry.1045781291" required>
             <option value="">اختر النوع</option>
-            <option value="Male">ذكر</option>
-            <option value="Female">أنثى</option>
+            <option value="ذكر">ذكر</option>
+            <option value="أنثى">أنثى</option>
         </select>
 
         <!-- الشهادة -->
-        <select name="certificate" required>
+        <select name="entry.1153094005" required>
             <option value="">اختر الشهادة</option>
-            <option value="HighSchool">اعدادية عامة</option>
-            <option value="TechnicalDiploma">اعدادية ازهرية</option>
+            <option value="شهادة الثانوية العامة">شهادة الثانوية العامة</option>
+            <option value="شهادة الأزهر">شهادة الأزهر</option>
         </select>
 
         <!-- رقم الموبايل -->
-        <input type="tel" name="phone" placeholder="رقم الموبايل" required>
+        <input type="tel" name="entry.1045781291" placeholder="رقم الموبايل" required>
 
         <!-- البريد الإلكتروني -->
-        <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+        <input type="email" name="entry.1388027992" placeholder="البريد الإلكتروني" required>
 
         <!-- العنوان بالتفصيل -->
-        <textarea name="address" placeholder="عنوان السكن بالتفصيل" required></textarea>
+        <textarea name="entry.1919320270" placeholder="عنوان السكن بالتفصيل" required></textarea>
 
         <!-- اسم ولي الأمر -->
-        <input type="text" name="guardian_name" placeholder="اسم ولي الأمر" required>
+        <input type="text" name="entry.879459139" placeholder="اسم ولي الأمر" required>
 
         <!-- وظيفة ولي الأمر -->
-        <input type="text" name="guardian_job" placeholder="وظيفة ولي الأمر" required>
+        <input type="text" name="entry.879459139" placeholder="وظيفة ولي الأمر" required>
 
         <!-- سنة التخرج -->
-        <input type="text" name="graduation_year" placeholder="سنة التخرج" required>
+        <input type="text" name="entry.1711948128" placeholder="سنة التخرج" required>
 
         <!-- المجموع -->
-        <input type="text" name="total_grade" placeholder="المجموع" required>
+        <input type="text" name="entry.819576559" placeholder="المجموع" required>
 
         <!-- زر الإرسال -->
         <button type="submit">إرسال البيانات</button>
